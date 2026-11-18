@@ -1,0 +1,3 @@
+Braille Buttons:
+Braille Router Keys:
+Braille Controls: ScreenReaderControl.2

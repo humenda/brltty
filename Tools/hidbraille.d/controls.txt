@@ -1,0 +1,18 @@
+Braille Cells: Rpt:01 Off:0 Siz:8 Cnt:12 Dots:8 Len:13
+Braille Control: ScreenReaderControl.1: Rpt:02 Off:0 Key:0
+Braille Control: ScreenReaderControl.2: Rpt:02 Off:1 Key:1
+Braille Control: ScreenReaderControl.3: Rpt:02 Off:2 Key:2
+Braille Control: ScreenReaderControl.4: Rpt:02 Off:3 Key:3
+Braille Control: LeftControl.1: Rpt:03 Off:0 Key:0
+Braille Control: LeftControl.2: Rpt:03 Off:1 Key:1
+Braille Control: LeftControl.3: Rpt:03 Off:2 Key:2
+Braille Control: RightControl.1: Rpt:03 Off:8 Key:0
+Braille Control: RightControl.2: Rpt:03 Off:9 Key:1
+Braille Control: RightControl.3: Rpt:03 Off:10 Key:2
+Braille Control: FrontControl.1: Rpt:03 Off:16 Key:0
+Braille Control: FrontControl.2: Rpt:03 Off:17 Key:1
+Braille Control: FrontControl.3: Rpt:03 Off:18 Key:2
+Braille Control: FrontControl.4: Rpt:03 Off:19 Key:3
+Braille Screen Reader Identifier: Rpt:04 Ftr Off:0 Siz:128 Len:17
+Braille Input Report: Rpt:02 Len:2
+Braille Input Report: Rpt:03 Len:4

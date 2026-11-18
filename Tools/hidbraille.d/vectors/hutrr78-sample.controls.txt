@@ -1,0 +1,3 @@
+Braille Buttons: KeyboardLeftSpace
+Braille Router Keys: 0
+Braille Controls: FrontControl.4 LeftControl.1 RightControl.1

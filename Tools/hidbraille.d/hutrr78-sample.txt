@@ -1,0 +1,28 @@
+Braille Cells: Rpt:00 Off:0 Siz:8 Cnt:20 Dots:8 Len:21
+Braille Router Set: RouterSet1: Rpt:00 Off:32 Siz:1 Cnt:20
+Braille Button: KeyboardDot1: Rpt:00 Off:0 Key:0
+Braille Button: KeyboardDot2: Rpt:00 Off:1 Key:1
+Braille Button: KeyboardDot3: Rpt:00 Off:2 Key:2
+Braille Button: KeyboardDot4: Rpt:00 Off:3 Key:3
+Braille Button: KeyboardDot5: Rpt:00 Off:4 Key:4
+Braille Button: KeyboardDot6: Rpt:00 Off:5 Key:5
+Braille Button: KeyboardDot7: Rpt:00 Off:6 Key:6
+Braille Button: KeyboardDot8: Rpt:00 Off:7 Key:7
+Braille Button: KeyboardLeftSpace: Rpt:00 Off:8 Key:9
+Braille Button: KeyboardRightSpace: Rpt:00 Off:9 Key:10
+Braille Button: JoystickCenter: Rpt:00 Off:10 Key:15
+Braille Button: JoystickUp: Rpt:00 Off:11 Key:16
+Braille Button: JoystickDown: Rpt:00 Off:12 Key:17
+Braille Button: JoystickLeft: Rpt:00 Off:13 Key:18
+Braille Button: JoystickRight: Rpt:00 Off:14 Key:19
+Braille Control: LeftControl.1: Rpt:00 Off:16 Key:0
+Braille Control: LeftControl.2: Rpt:00 Off:17 Key:1
+Braille Control: LeftControl.3: Rpt:00 Off:18 Key:2
+Braille Control: RightControl.1: Rpt:00 Off:19 Key:0
+Braille Control: RightControl.2: Rpt:00 Off:20 Key:1
+Braille Control: RightControl.3: Rpt:00 Off:21 Key:2
+Braille Control: FrontControl.1: Rpt:00 Off:24 Key:0
+Braille Control: FrontControl.2: Rpt:00 Off:25 Key:1
+Braille Control: FrontControl.3: Rpt:00 Off:26 Key:2
+Braille Control: FrontControl.4: Rpt:00 Off:27 Key:3
+Braille Input Report: Rpt:00 Len:7

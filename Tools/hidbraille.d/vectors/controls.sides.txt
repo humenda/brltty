@@ -1,0 +1,3 @@
+Braille Buttons:
+Braille Router Keys:
+Braille Controls: FrontControl.4 LeftControl.1 RightControl.3
