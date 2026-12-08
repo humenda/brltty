@@ -1,0 +1,27 @@
+###############################################################################
+# BRLTTY - A background process providing access to the console screen (when in
+#          text mode) for a blind person using a refreshable braille display.
+#
+# Copyright (C) 1995-2026 by The BRLTTY Developers.
+#
+# BRLTTY comes with ABSOLUTELY NO WARRANTY.
+#
+# This is free software, placed under the terms of the
+# GNU Lesser General Public License, as published by the Free Software
+# Foundation; either version 2.1 of the License, or (at your option) any
+# later version. Please see the file LICENSE-LGPL for details.
+#
+# Web Page: http://brltty.app/
+#
+# This software is maintained by Dave Mielke <dave@mielke.cc>.
+###############################################################################
+
+note ScreenReaderControl refers to the screen reader controls of the display.
+note ScreenReaderControl.n is Button n within the screen reader control
+note collection. Each screen reader defines their meaning. None are bound by
+note default. Use, for example, "bind ScreenReaderControl.1 HELP" to give one a
+note meaning.
+note FrontControl, LeftControl, RightControl and TopControl refer to the
+note buttons of the front, left, right and top control collections. The display
+note defines their meaning. None are bound by default.
+note * Run brltty with -ldebug -lbrlkeys to see which keys a display sends.
